@@ -113,6 +113,7 @@
 - *Programming Bitcoin* by Jimmy Song - A guide to programming Bitcoin for developers.
 - *Digital Gold* by Nathaniel Popper - A history of Bitcoin's rise as a new form of currency.
 - *Inventing Bitcoin* by Yan Pritzker - An introduction to the inner workings of Bitcoin.
+- *Why Bitcoin Had to Exist* by Borja Burguillos - A plain-English book on why money keeps losing value and why Bitcoin was built as the answer ([book page](https://borbur.net/books/why-bitcoin-had-to-exist/), free first chapter; Spanish edition *Por qué existe Bitcoin*).
 
 ## Community
 
