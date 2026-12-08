@@ -59,6 +59,7 @@
 - [Wasabi Wallet](https://wasabiwallet.io/) - A privacy-focused Bitcoin wallet with built-in coin mixing.
 - [BlueWallet](https://bluewallet.io/) - A mobile wallet for Bitcoin and the Lightning Network.
 - [Samourai Wallet](https://samouraiwallet.com/) - A mobile wallet focused on privacy and security.
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain Web and Telegram Mini App crypto wallet (BTC, TON, USDT) with instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs, and 20,000+ gift cards.
 
 ## Exchanges and Trading
 
