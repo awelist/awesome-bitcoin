@@ -83,6 +83,7 @@
 - [Antminer](https://www.bitmain.com/) - Popular hardware for Bitcoin mining.
 - [NiceHash](https://www.nicehash.com/) - A platform for Bitcoin mining and hash power marketplace.
 - [Braiin OS](https://braiins.com/os) - An open-source operating system for Bitcoin mining.
+- [RentHash Hashpower Price Index](https://renthash.io/hashpower-price-index) - Median daily cost to rent SHA-256 and other mining hashrate, with a free JSON feed and an open-source CLI.
 
 ## Lightning Network
 
