@@ -41,6 +41,7 @@
 - [Bitcoin for Beginners (Guide)](https://www.coindesk.com/learn/bitcoin-101) - An introductory guide covering the basics of Bitcoin.
 - [How to Buy Bitcoin](https://www.coinbase.com/learn/buying/how-to-buy-bitcoin) - A guide to buying Bitcoin safely.
 - [Bitcoin Security Best Practices](https://bitcoin.org/en/secure-your-wallet) - Tips for keeping your Bitcoin safe.
+- [Bitcoin Deep Dive (ChainHandbook)](https://chainhandbook.com/learn/paths/bitcoin-deep-dive/) - A free 8-lesson course on how Bitcoin works, from mining and the halving to Lightning and BIPs, with sources and a short quiz after each lesson.
 
 ## Development Tools
 
