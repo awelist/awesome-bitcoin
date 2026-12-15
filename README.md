@@ -98,6 +98,7 @@
 - [Hashcash - A Denial of Service Counter-Measure (1997)](http://www.hashcash.org/papers/hashcash.pdf) - The paper describing the proof-of-work algorithm used by Bitcoin.
 - [The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments (2016)](https://lightning.network/lightning-network-paper.pdf) - The whitepaper introducing the Lightning Network.
 - [Selfish Mining: A Theoretical Analysis (2013)](https://arxiv.org/abs/1311.0243) - A paper on mining strategies that can undermine Bitcoin's security.
+- [Does Anyone Price in Bitcoin? (2026)](https://theeconomicnode.com/research/does-anyone-price-in-bitcoin/) - Open-data study of whether small on-chain payments are round in bitcoin units or in dollars, 2010 to 2026, with code and a reproducible notebook.
 
 ## Learning Resources
 
