@@ -83,6 +83,7 @@
 - [Antminer](https://www.bitmain.com/) - Popular hardware for Bitcoin mining.
 - [NiceHash](https://www.nicehash.com/) - A platform for Bitcoin mining and hash power marketplace.
 - [Braiin OS](https://braiins.com/os) - An open-source operating system for Bitcoin mining.
+- [SoloMiner](https://github.com/thesolominer/SoloMiner) - An open-source Android app for solo Bitcoin mining over Stratum that checks each job pays the user's own address.
 
 ## Lightning Network
 
