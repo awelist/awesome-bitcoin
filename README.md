@@ -67,6 +67,7 @@
 - [Kraken](https://www.kraken.com/) - A trusted exchange with a variety of Bitcoin trading pairs.
 - [Bitstamp](https://www.bitstamp.net/) - One of the oldest Bitcoin exchanges, known for its reliability.
 - [Swan Bitcoin](https://www.swanbitcoin.com/) - A platform for recurring Bitcoin purchases.
+- [SwapRoute Bitcoin swaps](https://botshelfvampire.github.io/btc/) - A non-custodial web page for swapping BTC to LTC through THORChain, signed in the user's own Bitcoin wallet, with a 0.25% fee paid in BTC in the same transaction.
 
 ## Block Explorers
 
