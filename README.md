@@ -105,6 +105,7 @@
 - [Bitcoin Optech](https://bitcoinops.org/) - A resource for Bitcoin developers and technical updates.
 - [Bitcoin and Cryptocurrency Technologies (Coursera)](https://www.coursera.org/learn/cryptocurrency) - A free course on Bitcoin and cryptocurrency technologies.
 - [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page) - A comprehensive resource for Bitcoin information.
+- [Is anything priced in bitcoin, or is it all dollars? (2026)](https://theeconomicnode.com/research/does-anyone-price-in-bitcoin/) - A study of how often transaction outputs are round in dollars versus round in bitcoin, with its code and data published.
 
 ## Books
 
