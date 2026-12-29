@@ -25,6 +25,7 @@
 
 ## General Resources
 
+- [Algoros Bitcoin Metrics](https://algoros.ai/metrics/) - Extensive catalog of Bitcoin on-chain, valuation, holder, network, mining, and market metrics with interactive historical charts, calculation explanations, source documentation, and update schedules.
 - [Bitcoin.org](https://bitcoin.org/) - The official website for Bitcoin, with resources for beginners and advanced users.
 - [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page) - A comprehensive wiki with information about Bitcoin.
 - [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf) - The original whitepaper by Satoshi Nakamoto describing Bitcoin as a peer-to-peer electronic cash system.
